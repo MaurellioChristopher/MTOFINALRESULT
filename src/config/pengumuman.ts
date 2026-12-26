@@ -270,7 +270,7 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
       deskripsi:
         "Meningkatkan dan menyalurkan kemampuan anggota internal lewat pelatihan berbasis soft skills, workshop, survei kebutuhan keterampilan, dan evaluasi hasil pelatihan.",
       proker: ["Open Discussion", "Training Internal"],
-      gambar: "/divisi/si.jpg",
+      gambar: "/divisi/si.jpg?v=2",
       gambarAlt: "Foto tim departemen Self Improvement MTO",
       aksen: "green",
     },
