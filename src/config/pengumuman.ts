@@ -160,7 +160,7 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
   surat: {
     perihal: "Keputusan Hasil Seleksi Anggota Baru Periode 2026/2027",
     kotaTanggal: "Bandung, 26 Desember 2026",
-    penandatanganKeterangan: "Yang meresmikan dan menyetujui,",
+    penandatanganKeterangan: "Meresmikan dan Menyetujui,",
     penandatanganJabatan: "Ketua Umum MTO",
     penandatanganNama: "Maurellio Christopher Yonathan",
     penandatanganTtdPath: "/ttd-ketum.png?v=2",
