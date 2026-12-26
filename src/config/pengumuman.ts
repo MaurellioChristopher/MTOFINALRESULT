@@ -242,7 +242,7 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
         "Makrab MTO",
         "KPI",
       ],
-      gambar: "/divisi/mi.jpg",
+      gambar: "/divisi/mi.jpg?v=2",
       gambarAlt: "Foto tim departemen Managerial Internal MTO",
       aksen: "maroon",
     },
