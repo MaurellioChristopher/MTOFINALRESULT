@@ -1,0 +1,34 @@
+[
+  {
+    "nama": "Contoh Peserta Lolos",
+    "email": "contoh.lolos@mto.example",
+    "status": "lolos",
+    "divisi": "Training & Development",
+    "nim": "1201260001"
+  },
+  {
+    "nama": "Contoh Peserta Lolos Tanpa Divisi",
+    "email": "contoh.umum@mto.example",
+    "status": "lolos",
+    "nim": "1201260002"
+  },
+  {
+    "nama": "Contoh Peserta Tidak Lolos",
+    "email": "contoh.tidak@mto.example",
+    "status": "tidak",
+    "nim": "1201260003"
+  },
+  {
+    "nama": "Contoh Peserta Ganda Pertama",
+    "email": "contoh.ganda@mto.example",
+    "status": "lolos",
+    "divisi": "Public Relations",
+    "nim": "1201260011"
+  },
+  {
+    "nama": "Contoh Peserta Ganda Kedua",
+    "email": "contoh.ganda@mto.example",
+    "status": "tidak",
+    "nim": "1201260012"
+  }
+]
