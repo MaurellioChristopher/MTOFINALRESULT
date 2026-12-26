@@ -5,9 +5,9 @@ import { PENGUMUMAN_CONFIG } from "@/config/pengumuman";
 
 const AKSEN_DIVISI = {
   maroon: "#731010",
-  gold: "#7F5800",
-  green: "#1B7F4B",
-  muted: "#5C4742",
+  gold: "#731010",
+  green: "#731010",
+  muted: "#731010",
 } as const;
 
 export default function HomePage() {

@@ -163,7 +163,7 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
     penandatanganKeterangan: "Yang meresmikan dan menyetujui,",
     penandatanganJabatan: "Ketua Umum MTO",
     penandatanganNama: "Maurellio Christopher Yonathan",
-    penandatanganTtdPath: "/ttd-ketum.png",
+    penandatanganTtdPath: "/ttd-ketum.png?v=2",
     penandatanganTtdAlt: "Stempel MTO dan tanda tangan Ketua Umum MTO",
   },
   hasilLolos: {
@@ -259,7 +259,7 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
         "Gathering with Alumni",
         "MTO-COMPAS",
       ],
-      gambar: "/divisi/sd.jpg",
+      gambar: "/divisi/sd.jpg?v=2",
       gambarAlt: "Foto tim departemen Self Development MTO",
       aksen: "gold",
     },

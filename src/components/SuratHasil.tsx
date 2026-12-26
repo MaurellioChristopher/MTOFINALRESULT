@@ -202,9 +202,9 @@ export function SuratHasil({
                 <img
                   src={surat.penandatanganTtdPath}
                   alt={surat.penandatanganTtdAlt}
-                  width={154}
+                  width={177}
                   height={130}
-                  className="my-2 h-[106px] w-auto sm:h-[118px] object-contain mix-blend-multiply"
+                  className="my-2.5 h-[112px] w-auto sm:h-[124px] object-contain mix-blend-multiply"
                 />
 
                 <p className="font-display font-bold text-[14px] text-[var(--color-mto-ink)] underline underline-offset-4 decoration-[var(--color-mto-border)]">
