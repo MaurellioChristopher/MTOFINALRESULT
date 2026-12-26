@@ -223,9 +223,8 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
       "https://chat.whatsapp.com/BuKAVePFJGZ9sC2Sycig0U?s=cl&p=i&iam=2",
     instagram: "https://instagram.com/mto.fri",
     instagramHandle: "@mto.fri",
-    // Ganti nomor dengan WhatsApp narahubung panitia (format 628...).
     waPanitia:
-      "https://wa.me/6280000000000?text=Halo%20Panitia%20MTO%2C%20saya%20ingin%20menanyakan%20email%20pendaftaran%20saya%20yang%20belum%20ditemukan%20di%20halaman%20pengumuman%202026%2F2027.",
+      "https://wa.me/628986162446?text=Halo%20Panitia%20MTO%2C%20saya%20ingin%20menanyakan%20email%20pendaftaran%20saya%20yang%20belum%20ditemukan%20di%20halaman%20pengumuman%202026%2F2027.",
   },
   divisiMto: [
     {
