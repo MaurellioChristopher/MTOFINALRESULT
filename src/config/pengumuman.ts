@@ -287,7 +287,7 @@ export const PENGUMUMAN_CONFIG: ConfigPengumuman = {
         "MT Cast",
         "Collaboration",
       ],
-      gambar: "/divisi/mp.jpg",
+      gambar: "/divisi/mp.jpg?v=2",
       gambarAlt: "Foto tim departemen Media Publication MTO",
       aksen: "muted",
     },
